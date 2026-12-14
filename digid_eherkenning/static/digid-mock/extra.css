@@ -32,4 +32,24 @@
     display: block;
 }
 
+/* replacements for inline style attributes, so the mock pages work under a strict CSP */
+.digidmock-header-spacer {
+    margin-top: 15px;
+}
 
+.digidmock-main-content {
+    outline: none;
+}
+
+.digidmock-question-icon {
+    font-size: 75%;
+    color: #282828;
+}
+
+.digidmock-tile-arrow {
+    float: right;
+}
+
+.digidmock-list-spaced {
+    margin-bottom: 48px;
+}
