@@ -40,7 +40,7 @@ class BaseBackend(ModelBackend):
         General technical errors, are logged using this method.
         """
         if exception is not None:
-            logger.exception(message, extra={"request": request})
+            logger.error(message, exc_info=exception, extra={"request": request})
         else:
             logger.error(message, extra={"request": request})
 
