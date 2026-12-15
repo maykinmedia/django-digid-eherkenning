@@ -1,4 +1,4 @@
-{% load static %}
+{% load static digid_eherkenning_csp %}
 <!DOCTYPE html>
 <html class='no-javascript' lang='nl'>
 <head>
@@ -16,7 +16,7 @@
     <link href='{% static 'digid-mock/assets/ro-favicon-wit-0xffffff.png' %}' rel='shortcut icon'/>
     <link rel="stylesheet" media="all" href="{% static 'digid-mock/assets/application.css' %}"/>
     <link rel="stylesheet" media="all" href="{% static 'digid-mock/extra.css' %}"/>
-    <script src="{% static 'digid-mock/extra.js' %}"></script>
+    <script {% csp_nonce_attr %} src="{% static 'digid-mock/extra.js' %}"></script>
 </head>
 <body>
 <div class='small window'>
@@ -30,10 +30,10 @@
                 </a>
                 <nav class='header-navigation'></nav>
             </div>
-            <div style='margin-top: 15px'></div>
+            <div class='digidmock-header-spacer'></div>
         </header>
         <div class='main'>
-            <section class='main-content' id='main_content' style='outline: none' tabindex='-1'>
+            <section class='main-content digidmock-main-content' id='main_content' tabindex='-1'>
                 <div class="heading_with_icon"><img alt="Vignet" class="digid-logo"
                     src="{% static 'digid-mock/assets/digid_eo_rgb.svg' %}"/>
                     <h1 class="h2">
@@ -59,7 +59,7 @@
             <ul class='questions'>
                 <li class='questions-item'>
                     <a class='questions-question digidmock-anchor-placeholder'>
-                        <i class="icon-3941-delta-links-24px" style="font-size: 75%; color: #282828" aria-hidden='true'
+                        <i class="icon-3941-delta-links-24px digidmock-question-icon" aria-hidden='true'
                             aria-label="delta links icoon"></i>
                         Ik ben mijn gebruikersnaam vergeten
                     </a>

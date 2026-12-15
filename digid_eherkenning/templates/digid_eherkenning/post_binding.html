@@ -1,4 +1,4 @@
-{% load static %}
+{% load static digid_eherkenning_csp %}
 <!DOCTYPE html>
 <html>
     <head>
@@ -6,7 +6,7 @@
         <link rel="stylesheet" type="text/css" href="{% static 'digid_eherkenning/login_submit.css' %}">
     </head>
     <body>
-        <script src="{% static 'digid_eherkenning/login_submit.js' %}"></script>
+        <script {% csp_nonce_attr %} src="{% static 'digid_eherkenning/login_submit.js' %}"></script>
         <form class="digid-eherkenning-submit-form" method="post" action="{{ url }}" name="login">
             {{ form.as_p }}
             <input type="submit" value="U wordt doorgestuurd" />
